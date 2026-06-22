@@ -1,0 +1,67 @@
+---
+title: "Computing & Software"
+---
+
+My research relies heavily on statistical computing, and I am committed to open and reproducible science. I develop and maintain open-source software packages in R that implement the statistical methods underlying my research, making these tools freely available to the broader scientific community. I also develop interactive web-based tools using R Shiny to make my research accessible to a wider audience. All software and code associated with my publications is publicly available on GitHub.
+
+## Software Packages
+
+:::: {.columns}
+
+::: {.column width="48%"}
+### convoSPAT
+
+The **convoSPAT** package for R provides computationally efficient tools for fitting convolution-based nonstationary spatial Gaussian process models, in which covariance parameters such as local anisotropy, variance, and nugget are allowed to vary continuously across space using a discrete mixture component representation estimated via local likelihood methods.
+
+[CRAN](https://CRAN.R-project.org/package=convoSPAT) | [Paper](https://doi.org/10.18637/jss.v081.i14)  | [Reference manual](https://cran.r-project.org/web/packages/convoSPAT/convoSPAT.pdf)
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+### BayesNSGP
+
+The **BayesNSGP** package for R enables fully Bayesian inference for nonstationary spatial Gaussian process models, allowing spatially varying covariance parameters to be specified via regression or stochastic processes, with scalable approximate likelihood methods (NNGP and Vecchia) for large datasets and flexible MCMC sampling implemented via the nimble package.
+
+[CRAN](https://CRAN.R-project.org/package=BayesNSGP) | [Paper](https://doi.org/10.1080/00949655.2020.1792472) | [Reference manual](https://cran.r-project.org/web/packages/BayesNSGP/BayesNSGP.pdf)
+
+:::
+
+::::
+
+## Interactive Tools
+
+:::: {.columns}
+
+::: {.column width="48%"}
+### Gridded Seasonal Precipitation Explorer
+
+This app estimates seasonal mean and extreme precipitation over the United States
+for different combinations of external forcing and modes of climate variability.
+Users can explore spatial maps of precipitation and partition differences into
+individual contributions from specific modes of variability.
+
+[Launch App](https://mark-risser.shinyapps.io/gridded-ghcn-seas-precip/)
+
+![](images/gui1.png){width=100% fig-align="center"}
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+### Impossible Temperatures: Heatwave Attribution
+
+This app provides data-driven upper bounds and event attribution for extreme
+heatwaves globally. Users can explore factual and counterfactual probabilities
+for individual heatwave events, providing a rigorous framework for quantifying
+the influence of climate change on observed temperature extremes.
+
+[Launch App](https://mark-risser.shinyapps.io/impossible-temperatures/)
+
+![](images/gui2.png){width=100% fig-align="center"}
+:::
+
+::::

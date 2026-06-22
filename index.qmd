@@ -1,0 +1,39 @@
+---
+title: "Mark D. Risser"
+---
+
+:::: {.columns}
+
+::: {.column width="30%"}
+
+![](images/profile.jpg){.profile-photo}
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="65%"}
+**Staff Scientist \|** Earth and Environmental Sciences Area \| Lawrence Berkeley National Laboratory
+
+**Adjoint Assistant Professor** | Earth and Environmental Sciences Department | Vanderbilt University
+
+---
+
+Welcome to my personal website!
+
+My primary goal as a statistician is to use data science, Bayesian modeling, and computational tools to identify and quantify climate change. My research focuses on statistical climatology, extreme value analysis, Gaussian processes, and Bayesian modeling.
+
+[Google Scholar](https://scholar.google.com/citations?user=d-oOhUUAAAAJ&hl=en) |
+[GitHub](https://github.com/markdrisser) |
+[CV](cv.pdf)
+:::
+
+::::
+
+## Recent News
+
+- **May, 2026**: our paper titled [gp2Scale: A Class of Compactly-Supported Non-Stationary Kernels and Distributed Computing for Exact Gaussian Processes on 10 Million Data Points](https://doi.org/10.48550/arXiv.2512.06143) was published in the ICML 2026 proceedings
+- **February, 2026**: our paper titled [Spatial scale-aware tail dependence modeling for high-dimensional spatial extremes](https://doi.org/10.1080/01621459.2026.2627493) led by Muyang Shi was published in Journal of the American Statistical Association
+- **November, 2025**: our paper titled [Compactly-supported nonstationary kernels for computing exact Gaussian processes on big data](https://doi.org/10.1002/env.70054) was published in Environmetrics
+- **May, 2025**: our paper titled [Upper bounds for 21st-century surface air temperatures in the Western United States](http://dx.doi.org/10.1088/1748-9326/adda62) was published in Environmental Research Letters

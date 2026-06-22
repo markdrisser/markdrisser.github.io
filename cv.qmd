@@ -1,0 +1,5 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download CV (PDF)](cv.pdf)
