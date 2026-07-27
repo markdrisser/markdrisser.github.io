@@ -9,6 +9,7 @@ My research sits at the intersection of statistical methodology and climate scie
 <details open>
 <summary>**2026**</summary>
 
+- Bercos-Hickey, E., Mafouz, N., Beydoun, H., Keen, N.D., Patricola-DiRosario, C.M., **Risser, M.D.** (2026) Orographic Effects on Precipitation from Hurricane Helene. *Geophysical Research Letters*, [Link](https://doi.org/10.1029/2025GL121382)
 
 - Rhoades, A.M., North, J.S., Rudisill, W., Hatchett, B., **Risser, M.D.**, et al. (2026) Snow-eater heatwaves of the western United States. *Science Advances*. [Link](https://doi.org/)
 
